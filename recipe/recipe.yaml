@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/django-jsonstore/django_jsonstore-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/django-jsonstore/django_jsonstore-${{ version }}.tar.gz
   sha256: b571ef4b7201a9c489979d4e9ca92e3c066d13cb58515ebb0cc496ae9219a580
 
 build:
